@@ -53,17 +53,13 @@ Building. Learning. Innovating. 🚀
 
 ---
 
-
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=VenySync&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VenySync&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=VenySync&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
 </div>
-
 
 ---
 
@@ -83,8 +79,6 @@ Building. Learning. Innovating. 🚀
   </a>
 </p>
 
-
-
 <div align="center">
 
 ### ✨ Building the Future with Code & AI ✨
@@ -92,3 +86,9 @@ Building. Learning. Innovating. 🚀
 **Thanks for visiting my profile!** 🚀
 
 </div>
+
+
+
+
+
+
