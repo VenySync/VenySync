@@ -57,7 +57,7 @@ Building. Learning. Innovating. 🚀
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=VenySync&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+<img src="./profile/stats.svg" alt="GitHub Statistics" />
 
 </div>
 
