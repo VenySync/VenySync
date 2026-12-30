@@ -56,9 +56,7 @@ Building. Learning. Innovating. 🚀
 ## 📊 GitHub Statistics
 
 <div align="center">
-
-<img src="./profile/stats.svg" alt="GitHub Statistics" />
-
+  <img src="./profile/stats.svg" alt="GitHub Statistics" />
 </div>
 
 ---
