@@ -1,13 +1,29 @@
 
 <div align="center">
 
-  <!-- Profile Photo and Animated GIF -->
-  <img src="./elaveny.jpg" width="150" alt="Elaveny Profile Photo" />
-  <img src="./elaveny-developer.gif" width="350" alt="Animated Developer Profile" />
+  <!-- Animated Developer Profile -->
+  <img
+    src="./elaveny-developer.gif"
+    width="500"
+    alt="Elaveny Sivanesan - Developer Profile"
+  />
 
-  # 👋 Hi, I'm Elaveny Sivanesan
+  <h1>👋 Hi, I'm Elaveny Sivanesan</h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B45CFF&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;AI+%26+Software+Development+Enthusiast" alt="Typing SVG" />
+  <!-- Typing Animation -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B45CFF&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;AI+%26+Software+Development+Enthusiast;Building+Innovative+Web+Applications;Always+Learning+Something+New!"
+    alt="Typing SVG"
+  />
+
+  <h3>💻 Aspiring Full Stack Developer | AI Enthusiast</h3>
+
+  **Building. Learning. Innovating.** 🚀
+
+  <img
+    src="https://komarev.com/ghpvc/?username=VenySync&color=8B35FF&style=for-the-badge&label=PROFILE+VIEWS"
+    alt="Profile Views"
+  />
 
 </div>
 
