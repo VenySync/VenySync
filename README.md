@@ -15,10 +15,10 @@
     alt="Hi, I'm Elaveny Sivanesan"
   />
   <!-- Animated Developer Introduction -->
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=B45CFF&center=true&vCenter=true&width=750&height=50&lines=👋+Welcome+To+My+GitHub+Profile;💻+Passionate+About+Technology;🚀+Exploring+AI+%26+Web+Development"
-    alt="Animated Introduction"
-  />
+<img
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=B45CFF&center=true&vCenter=true&width=750&height=50&lines=Welcome+To+My+GitHub+Profile;Passionate+About+Technology;Exploring+AI+%26+Web+Development"
+  alt="Welcome To My GitHub Profile"
+/>
 
   <!-- Developer Role -->
   <img
