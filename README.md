@@ -153,21 +153,32 @@
 
 <div align="center">
 
- <div align="center">
-
+  <!-- Animated Thank You Message -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1500&color=B45CFF&center=true&vCenter=true&width=750&height=60&lines=Building+the+Future+with+Code+%26+AI;Innovating+One+Line+at+a+Time;Turning+Ideas+Into+Digital+Reality"
-    alt="Building the Future with Code and AI"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1800&color=8B35FF&center=true&vCenter=true&width=750&height=55&lines=Thank+You+for+Visiting+My+Profile!;Hope+You+Enjoyed+Exploring!;See+You+Again+Soon!"
+    alt="Animated Thank You Message"
   />
 
   <br/>
 
-  **Thanks for visiting my profile!** 🚀
+  <!-- Animated Footer Text -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1500&color=B45CFF&center=true&vCenter=true&width=650&height=40&lines=Keep+Learning+%E2%80%A2+Keep+Building;Code+Your+Dreams+Into+Reality;Stay+Creative+%26+Keep+Innovating"
+    alt="Animated Footer Message"
+  />
 
 </div>
 
- 
+<br/>
 
+<!-- Animated Purple Footer Wave -->
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:050824,40:8B35FF,100:B45CFF&height=160&section=footer&animation=fadeIn"
+    width="100%"
+    alt="Purple Animated Footer"
+  />
+</div>
 
 
 
