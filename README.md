@@ -29,13 +29,15 @@
 
 ## 👨‍💻 About Me
 
--🌱 Learning Next.js, React, TypeScript and JavaScript.
--🤖 Interested in Artificial Intelligence and Machine Learning.
--💻 Building modern Full Stack Web Applications.
--🚀 Developing AI-powered software solutions.
--🎯 Always exploring new technologies and improving my skills.
+🌱 Learning Next.js, React, TypeScript and JavaScript.
 
----
+🤖 Interested in Artificial Intelligence and Machine Learning.
+
+💻 Building modern Full Stack Web Applications.
+
+🚀 Developing AI-powered software solutions.
+
+🎯 Always exploring new technologies and improving my skills.
 
 ## 🛠️ Tech Stack
 
