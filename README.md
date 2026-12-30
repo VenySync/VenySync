@@ -24,9 +24,9 @@
 - 🎯 Always exploring new technologies and improving my skills.
 <div align="center">
   <img
-    src="./elaveny-developer.png"
+    src="./elaveny-developer.png.png"
     width="300"
-    alt="Elaveny Sivanesan"
+    alt="Elaveny Sivanesan - Developer Profile"
   />
 </div>
 
