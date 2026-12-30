@@ -1,4 +1,3 @@
-
 <div align="center">
 
   <!-- Animated Developer Profile -->
@@ -8,21 +7,28 @@
     alt="Elaveny Sivanesan - Developer Profile"
   />
 
-  <h1>👋 Hi, I'm Elaveny Sivanesan</h1>
-
-  <!-- Typing Animation -->
+  <!-- Name Animation: Left to Right -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B45CFF&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;AI+%26+Software+Development+Enthusiast;Building+Innovative+Web+Applications;Always+Learning+Something+New!"
-    alt="Typing SVG"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=B45CFF&center=true&vCenter=true&width=750&height=60&lines=👋+Hi,+I'm+Elaveny+Sivanesan"
+    alt="Animated Name"
+  />
+
+  <!-- Developer Role Animation -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=8B35FF&center=true&vCenter=true&width=750&height=60&lines=Aspiring+Full+Stack+Developer;AI+%26+Software+Development+Enthusiast;Building+Innovative+Web+Applications;Always+Learning+Something+New!"
+    alt="Animated Developer Roles"
   />
 
   <h3>💻 Aspiring Full Stack Developer | AI Enthusiast</h3>
 
   **Building. Learning. Innovating.** 🚀
 
+</div>
+
+
   
 
-</div>
+
 
 
 
