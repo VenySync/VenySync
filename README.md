@@ -153,9 +153,10 @@
 
 <div align="center">
 
-  <!-- Animated Footer Message -->
+ <div align="center">
+
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1500&color=B45CFF&center=true&vCenter=true&width=750&height=60&lines=✨+Building+the+Future+with+Code+%26+AI+✨;🚀+Innovating+One+Line+at+a+Time;💜+Turning+Ideas+Into+Digital+Reality"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1500&color=B45CFF&center=true&vCenter=true&width=750&height=60&lines=Building+the+Future+with+Code+%26+AI;Innovating+One+Line+at+a+Time;Turning+Ideas+Into+Digital+Reality"
     alt="Building the Future with Code and AI"
   />
 
@@ -165,19 +166,7 @@
 
 </div>
 
-<br/>
-
-<div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:8B35FF,50:B45CFF,100:050824&height=150&section=footer&animation=twinkling"
-    width="100%"
-    alt="Animated Purple Footer Wave"
-  />
-</div>
-
-
-
-
+ 
 
 
 
