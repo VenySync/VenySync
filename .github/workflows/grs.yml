@@ -1,19 +1,19 @@
 
 
-
 name: Generate GitHub Stats
 
-'on':
+on:
   workflow_dispatch:
   schedule:
     - cron: "0 3 * * *"
 
-permissions:
-  contents: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -22,9 +22,10 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: "username=VenySync&show_icons=true&theme=tokyonight&hide_border=true"
+          options: username=VenySync&show_icons=true&theme=tokyonight&hide_border=true
           path: profile/stats.svg
           token: ${{ secrets.PAT_TOKEN }}
+          fail_on_error: true
 
       - name: Commit Stats
         run: |
