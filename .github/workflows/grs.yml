@@ -23,7 +23,7 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT_TOKEN }}
 
       - name: Commit Stats
         run: |
@@ -32,3 +32,4 @@ jobs:
           git add profile/stats.svg
           git commit -m "Update GitHub stats" || exit 0
           git push
+
