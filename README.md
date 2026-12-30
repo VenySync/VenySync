@@ -20,10 +20,7 @@
 
   **Building. Learning. Innovating.** 🚀
 
-  <img
-    src="https://komarev.com/ghpvc/?username=VenySync&color=8B35FF&style=for-the-badge&label=PROFILE+VIEWS"
-    alt="Profile Views"
-  />
+  
 
 </div>
 
