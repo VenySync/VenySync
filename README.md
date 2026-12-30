@@ -24,15 +24,7 @@
 
 </div>
 
-### 💻 Aspiring Full Stack Developer | AI Enthusiast
 
-**Building. Learning. Innovating.** 🚀
-
-<img src="https://komarev.com/ghpvc/?username=VenySync&color=8B35FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-
-</div>
-
----
 
 ## 👨‍💻 About Me
 
@@ -47,34 +39,70 @@
 
 ## 🛠️ Tech Stack
 
-### Frontend
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend Skills" />
-</p>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B45CFF&center=true&vCenter=true&width=400&lines=Frontend+Development;Backend+Development;Database+%26+Tools"
+    alt="Tech Stack Animation"
+  />
 
-### Backend
+  ### 💻 Frontend
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Backend Skills" />
-</p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend Skills" />
 
-### Database & Tools
+  <br/><br/>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma,docker,git,github,vscode" alt="Database and Tools" />
-</p>
+  ### ⚙️ Backend
 
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi&theme=dark" alt="Backend Skills" />
+
+  <br/><br/>
+
+  ### 🗄️ Database & Tools
+
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma,docker,git,github,vscode&theme=dark" alt="Database and Tools" />
+
+</div>
 ---
-
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 🎙️ VoiceDuo | AI-powered real-time voice conversation system |
-| 🤖 AI Answer Sheet Evaluator | Multilingual handwritten answer evaluation |
-| 🏥 MediCore HMS Signora | Healthcare management and digital signing system |
-| 🌐 HORIZON TeamHub | AI-powered event management platform |
+<div align="center">
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B45CFF&center=true&vCenter=true&width=500&lines=My+Featured+Projects;Building+Innovative+Solutions;AI+%26+Full+Stack+Development"
+    alt="Featured Projects Animation"
+  />
+
+  <br/>
+
+  <table align="center">
+    <tr>
+      <td align="center">
+        🎙️ <b>VoiceDuo</b><br/>
+        AI-powered real-time voice conversation system
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        🤖 <b>AI Answer Sheet Evaluator</b><br/>
+        Multilingual handwritten answer evaluation
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        🏥 <b>MediCore HMS Signora</b><br/>
+        Healthcare management and digital signing system
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        🌐 <b>HORIZON TeamHub</b><br/>
+        AI-powered event management platform
+      </td>
+    </tr>
+  </table>
+
+</div>
 
 ---
 
