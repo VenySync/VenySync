@@ -1,5 +1,6 @@
 
 
+
 name: Update GitHub Stats
 
 on:
@@ -18,12 +19,14 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Generate GitHub Stats
-        uses: readme-tools/github-readme-stats-action@v1
+        id: stats
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true
           path: profile/stats.svg
           token: ${{ secrets.PAT_TOKEN }}
+          fail_on_error: true
 
       - name: Commit Stats
         run: |
