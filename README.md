@@ -7,7 +7,9 @@
 
 ### 💻 Aspiring Full Stack Developer | AI Enthusiast
 
-Building. Learning. Innovating. 🚀
+**Building. Learning. Innovating.** 🚀
+
+<img src="https://komarev.com/ghpvc/?username=VenySync&color=8B35FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
 
@@ -21,23 +23,30 @@ Building. Learning. Innovating. 🚀
 - 🚀 Developing AI-powered software solutions.
 - 🎯 Always exploring new technologies and improving my skills.
 
+<div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Coding Animation" />
+</div>
+
 ---
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend Skills" />
 </p>
 
 ### Backend
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Backend Skills" />
 </p>
 
 ### Database & Tools
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma,docker,git,github,vscode" />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma,docker,git,github,vscode" alt="Database and Tools" />
 </p>
 
 ---
@@ -53,8 +62,6 @@ Building. Learning. Innovating. 🚀
 
 ---
 
-
-
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -65,36 +72,31 @@ Building. Learning. Innovating. 🚀
 
 </div>
 
+---
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
   <a href="https://github.com/VenySync">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=VenySync&bg_color=050824&color=B45CFF&line=8B35FF&point=FFFFFF&area=true&area_color=8B35FF&hide_border=true&custom_title=Elaveny's%20Contribution%20Journey"
-      width="100%"
-      alt="Elaveny Contribution Graph"
-    />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=VenySync&bg_color=050824&color=B45CFF&line=8B35FF&point=FFFFFF&area=true&area_color=8B35FF&hide_border=true&custom_title=Elaveny's%20Contribution%20Journey" width="100%" alt="Elaveny Contribution Graph" />
   </a>
 
 </div>
 
+---
 
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/elaveny-sivanesan-590834356">
-    LinkedIn
-  </a>
+  <a href="https://www.linkedin.com/in/elaveny-sivanesan-590834356">LinkedIn</a>
   &nbsp; | &nbsp;
-  <a href="https://elaveny.vercel.app/">
-    Portfolio
-  </a>
+  <a href="https://elaveny.vercel.app/">Portfolio</a>
   &nbsp; | &nbsp;
-  <a href="https://github.com/VenySync">
-    GitHub
-  </a>
+  <a href="https://github.com/VenySync">GitHub</a>
 </p>
+
+---
 
 <div align="center">
 
@@ -103,6 +105,19 @@ Building. Learning. Innovating. 🚀
 **Thanks for visiting my profile!** 🚀
 
 </div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8B35FF&height=120&section=footer" width="100%" alt="Purple Footer Wave" />
+</div>
+
+
+
+
+
+
+
+  
+
 
 
 
