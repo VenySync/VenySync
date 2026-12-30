@@ -3,14 +3,16 @@
   <!-- Animated Developer Profile -->
   <img
     src="./elaveny-developer.gif"
-    width="400"
-    alt="Hi, I'm Elaveny Sivanesan"
+    width="550"
+    alt="Elaveny Sivanesan - Developer Profile"
   />
 
-  <!-- Name Animation: Left to Right -->
+  <br/>
+
+  <!-- Name Animation -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=B45CFF&center=true&vCenter=true&width=750&height=60&lines=👋+Hi,+I'm+Elaveny+Sivanesan"
-   
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=B45CFF&center=true&vCenter=true&width=750&height=60&lines=Hi%2C+I%27m+Elaveny+Sivanesan"
+    alt="Hi, I'm Elaveny Sivanesan"
   />
 
   <!-- Developer Role Animation -->
@@ -19,13 +21,12 @@
     alt="Animated Developer Roles"
   />
 
-  <h3>💻 Aspiring Full Stack Developer | AI Enthusiast</h3>
+  <br/>
 
   **Building. Learning. Innovating.** 🚀
 
 </div>
-
-
+  
   
 
 
