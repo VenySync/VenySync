@@ -1,9 +1,15 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Elaveny Sivanesan
+  <!-- Profile Photo and Animated GIF -->
+  <img src="./elaveny.jpg" width="150" alt="Elaveny Profile Photo" />
+  <img src="./elaveny-developer.gif" width="350" alt="Animated Developer Profile" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B45CFF&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;AI+%26+Software+Development+Enthusiast;Building+Innovative+Web+Applications;Always+Learning+Something+New!" alt="Typing SVG" />
+  # 👋 Hi, I'm Elaveny Sivanesan
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B45CFF&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;AI+%26+Software+Development+Enthusiast" alt="Typing SVG" />
+
+</div>
 
 ### 💻 Aspiring Full Stack Developer | AI Enthusiast
 
@@ -22,13 +28,7 @@
 - 💻 Building modern Full Stack Web Applications.
 - 🚀 Developing AI-powered software solutions.
 - 🎯 Always exploring new technologies and improving my skills.
-<div align="center">
-  <img
-    src="./elaveny-developer.png.png"
-    width="300"
-    alt="Elaveny Sivanesan - Developer Profile"
-  />
-</div>
+
 
 ---
 
