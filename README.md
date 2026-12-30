@@ -29,11 +29,11 @@
 
 ## 👨‍💻 About Me
 
-🌱 Learning Next.js, React, TypeScript and JavaScript.
-🤖 Interested in Artificial Intelligence and Machine Learning.
-💻 Building modern Full Stack Web Applications.
-🚀 Developing AI-powered software solutions.
-🎯 Always exploring new technologies and improving my skills.
+-🌱 Learning Next.js, React, TypeScript and JavaScript.
+-🤖 Interested in Artificial Intelligence and Machine Learning.
+-💻 Building modern Full Stack Web Applications.
+-🚀 Developing AI-powered software solutions.
+-🎯 Always exploring new technologies and improving my skills.
 
 ---
 
@@ -128,30 +128,6 @@
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=B45CFF&center=true&vCenter=true&width=650&height=50&lines=My+Contribution+Journey;Every+Commit+Builds+Progress;Learning+Through+Coding"
     alt="Contribution Journey"
   />
-
-  <a href="https://github.com/VenySync">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=VenySync&bg_color=050824&color=B45CFF&line=8B35FF&point=FFFFFF&area=true&area_color=8B35FF&hide_border=true&custom_title=Elaveny's%20Contribution%20Journey" width="100%" alt="Elaveny Contribution Graph" />
-  </a>
-
-</div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img src="./profile/stats.svg" alt="GitHub Statistics" width="49%" />
-
-  <img src="https://streak-stats.demolab.com?user=VenySync&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="49%" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
 
   <a href="https://github.com/VenySync">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=VenySync&bg_color=050824&color=B45CFF&line=8B35FF&point=FFFFFF&area=true&area_color=8B35FF&hide_border=true&custom_title=Elaveny's%20Contribution%20Journey" width="100%" alt="Elaveny Contribution Graph" />
