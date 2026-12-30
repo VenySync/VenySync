@@ -53,12 +53,27 @@ Building. Learning. Innovating. 🚀
 
 ---
 
+
+
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="./profile/stats.svg" alt="GitHub Statistics" />
+
+  <img src="./profile/stats.svg" alt="GitHub Statistics" width="49%" />
+
+  <img src="https://streak-stats.demolab.com?user=VenySync&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="49%" />
+
 </div>
 
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VenySync&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph" />
+
+</div>
 ---
 
 ## 🤝 Connect With Me
