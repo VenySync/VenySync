@@ -1,5 +1,4 @@
 
-
 name: Generate GitHub Stats
 
 on:
@@ -22,9 +21,9 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=VenySync&show_icons=true&theme=tokyonight&hide_border=true
+          options: "username=VenySync&show_icons=true&theme=tokyonight&hide_border=true"
           path: profile/stats.svg
-          token: ${{ secrets.PAT_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
       - name: Commit Stats
