@@ -14,18 +14,19 @@
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=B45CFF&center=true&vCenter=true&width=750&height=60&lines=Hi%2C+I%27m+Elaveny+Sivanesan"
     alt="Hi, I'm Elaveny Sivanesan"
   />
+  <!-- Animated Developer Introduction -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=B45CFF&center=true&vCenter=true&width=750&height=50&lines=👋+Welcome+To+My+GitHub+Profile;💻+Passionate+About+Technology;🚀+Exploring+AI+%26+Web+Development"
+    alt="Animated Introduction"
+  />
 
-  <!-- Developer Role Animation -->
+  <!-- Developer Role -->
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=8B35FF&center=true&vCenter=true&width=750&height=60&lines=Aspiring+Full+Stack+Developer;AI+%26+Software+Development+Enthusiast;Building+Innovative+Web+Applications;Always+Learning+Something+New!"
     alt="Animated Developer Roles"
   />
+  
 
-  <br/>
-
-  **Building. Learning. Innovating.** 🚀
-
-</div>
   
   
 
