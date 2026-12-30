@@ -22,9 +22,12 @@
 - 💻 Building modern Full Stack Web Applications.
 - 🚀 Developing AI-powered software solutions.
 - 🎯 Always exploring new technologies and improving my skills.
-
 <div align="center">
-  <img src="./images/elaveny-developer.png" width="100%" alt="Elaveny Sivanesan - Developer Profile" />
+  <img
+    src="./elaveny-developer.png"
+    width="300"
+    alt="Elaveny Sivanesan"
+  />
 </div>
 
 ---
