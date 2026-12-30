@@ -65,6 +65,20 @@ Building. Learning. Innovating. 🚀
 
 </div>
 
+## 📈 Contribution Activity
+
+<div align="center">
+
+  <a href="https://github.com/VenySync">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=VenySync&bg_color=050824&color=B45CFF&line=8B35FF&point=FFFFFF&area=true&area_color=8B35FF&hide_border=true&custom_title=Elaveny's%20Contribution%20Journey"
+      width="100%"
+      alt="Elaveny Contribution Graph"
+    />
+  </a>
+
+</div>
+
 
 ## 🤝 Connect With Me
 
