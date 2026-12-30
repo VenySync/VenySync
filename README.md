@@ -141,17 +141,27 @@
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/elaveny-sivanesan-590834356">LinkedIn</a>
-  &nbsp; | &nbsp;
-  <a href="https://elaveny.vercel.app/">Portfolio</a>
-  &nbsp; | &nbsp;
-  <a href="https://github.com/VenySync">GitHub</a>
-</p>
+<div align="center">
+
+  <!-- Animated Connect Heading -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1500&color=B45CFF&center=true&vCenter=true&width=650&height=55&lines=Let's+Connect!;Let's+Build+Something+Amazing;Feel+Free+to+Reach+Out!"
+    alt="Connect With Me Animation"
+  />
+
+  <br/><br/>
+
+  <a href="https://www.linkedin.com/in/elaveny-sivanesan-590834356">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-8B35FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="https://github.com/VenySync">
+    <img src="https://img.shields.io/badge/GitHub-Follow-B45CFF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+
+</div>
 
 ---
-
-<div align="center">
 
   <!-- Animated Thank You Message -->
   <img
