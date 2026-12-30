@@ -10,7 +10,7 @@
   <!-- Name Animation: Left to Right -->
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=B45CFF&center=true&vCenter=true&width=750&height=60&lines=👋+Hi,+I'm+Elaveny+Sivanesan"
-    alt="Animated Name"
+   
   />
 
   <!-- Developer Role Animation -->
