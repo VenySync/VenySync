@@ -24,7 +24,7 @@
 - 🎯 Always exploring new technologies and improving my skills.
 
 <div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Coding Animation" />
+  <img src="./images/elaveny-developer.png" width="100%" alt="Elaveny Sivanesan - Developer Profile" />
 </div>
 
 ---
