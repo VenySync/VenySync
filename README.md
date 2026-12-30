@@ -4,7 +4,7 @@
   <!-- Animated Developer Profile -->
   <img
     src="./elaveny-developer.gif"
-    width="500"
+    width="700"
     alt="Elaveny Sivanesan - Developer Profile"
   />
 
