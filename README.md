@@ -4,7 +4,7 @@
   <img
     src="./elaveny-developer.gif"
     width="400"
-    alt="Elaveny Sivanesan - Developer Profile"
+    alt="Hi, I'm Elaveny Sivanesan"
   />
 
   <!-- Name Animation: Left to Right -->
